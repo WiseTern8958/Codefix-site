@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>КодФикс — правка кода, тестирование и разработка игр</title>
+<meta name="description" content="Починю ваш код, протестирую проект или сделаю простую игру. Быстро, с объяснением, с гарантией.">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0d1117;color:#e6edf3;line-height:1.6}
+  a{color:#58a6ff;text-decoration:none}
+  .container{max-width:1100px;margin:0 auto;padding:0 20px}
+  header{padding:20px 0;border-bottom:1px solid #21262d;position:sticky;top:0;background:rgba(13,17,23,.95);backdrop-filter:blur(10px);z-index:10}
+  .logo{font-size:20px;font-weight:700}
+  .logo span{color:#58a6ff}
+  nav{display:flex;justify-content:space-between;align-items:center}
+  nav ul{display:flex;gap:24px;list-style:none}
+  nav a{color:#c9d1d9;font-size:14px}
+  nav a:hover{color:#58a6ff}
+  .btn{display:inline-block;padding:12px 24px;border-radius:8px;font-weight:600;font-size:15px;transition:.2s;cursor:pointer;border:none}
+  .btn-primary{background:#238636;color:#fff}
+  .btn-primary:hover{background:#2ea043}
+  .btn-outline{background:transparent;border:1px solid #30363d;color:#e6edf3}
+  .btn-outline:hover{border-color:#58a6ff;color:#58a6ff}
+  .hero{padding:80px 0;text-align:center}
+  .hero h1{font-size:42px;line-height:1.2;margin-bottom:20px;max-width:800px;margin-left:auto;margin-right:auto}
+  .hero h1 span{color:#58a6ff}
+  .hero p{font-size:19px;color:#8b949e;max-width:640px;margin:0 auto 32px}
+  .hero .cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  section{padding:70px 0;border-top:1px solid #21262d}
+  h2{font-size:32px;margin-bottom:12px;text-align:center}
+  .sub{text-align:center;color:#8b949e;margin-bottom:48px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+  .card{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:28px;transition:.2s}
+  .card:hover{border-color:#58a6ff;transform:translateY(-2px)}
+  .card h3{font-size:20px;margin-bottom:12px}
+  .card .price{color:#58a6ff;font-size:22px;font-weight:700;margin-bottom:16px}
+  .card ul{list-style:none;margin-bottom:20px}
+  .card li{color:#8b949e;font-size:14px;padding:4px 0}
+  .card li::before{content:"✓ ";color:#238636}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;counter-reset:step}
+  .step{text-align:center;padding:20px}
+  .step::before{counter-increment:step;content:counter(step);display:inline-flex;width:44px;height:44px;border-radius:50%;background:#238636;color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:16px;font-size:18px}
+  .step h3{font-size:16px;margin-bottom:8px}
+  .step p{color:#8b949e;font-size:14px}
+  .case{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin-bottom:16px}
+  .case h3{font-size:17px;margin-bottom:8px;color:#58a6ff}
+  .case p{color:#8b949e;font-size:14px}
+  .case .result{color:#3fb950;font-size:14px;margin-top:8px;font-weight:600}
+  form{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+  input,textarea{background:#0d1117;border:1px solid #30363d;border-radius:8px;padding:14px;color:#e6edf3;font-size:15px;font-family:inherit}
+  input:focus,textarea:focus{outline:none;border-color:#58a6ff}
+  textarea{resize:vertical;min-height:100px}
+  .contact-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+  footer{padding:40px 0;border-top:1px solid #21262d;text-align:center;color:#8b949e;font-size:13px}
+  footer a{margin:0 8px}
+  @media(max-width:600px){.hero h1{font-size:30px}nav ul{display:none}h2{font-size:26px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">Code<span>Fix</span></div>
+      <ul>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#cases">Кейсы</a></li>
+        <li><a href="#process">Как работаю</a></li>
+        <li><a href="#contact">Связаться</a></li>
+      </ul>
+      <a href="https://t.me/Minazun3" class="btn btn-primary" target="_blank">Написать в Telegram</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Починю ваш <span>код</span>, протестирую проект или сделаю <span>игру</span></h1>
+    <p>Разбираюсь в багах, объясняю, что было не так, и довожу до рабочего результата. Быстрые сроки, честные цены, код с комментариями.</p>
+    <div class="cta">
+      <a href="#contact" class="btn btn-primary">Оставить заявку</a>
+      <a href="https://t.me/Minazun3" class="btn btn-outline" target="_blank">Написать в Telegram</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <h2>Услуги и цены</h2>
+    <p class="sub">Фиксированные пакеты — без сюрпризов. Сложные задачи оцениваю индивидуально.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Правка и отладка кода</h3>
+        <div class="price">от 1 500 ₽</div>
+        <ul>
+          <li>Поиск и устранение багов</li>
+          <li>Доделка незаконченного проекта</li>
+          <li>Рефакторинг и объяснение кода</li>
+          <li>Python, JS, C#, SQL</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Заказать</a>
+      </div>
+      <div class="card">
+        <h3>Тестирование проекта</h3>
+        <div class="price">от 3 000 ₽</div>
+        <ul>
+          <li>Проверка сайта / игры / бота</li>
+          <li>Тест-план и чек-лист</li>
+          <li>Баг-репорты с шагами воспроизведения</li>
+          <li>Рекомендации по исправлению</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Заказать</a>
+      </div>
+      <div class="card">
+        <h3>Разработка игры / бота</h3>
+        <div class="price">от 15 000 ₽</div>
+        <ul>
+          <li>Веб-игры, гиперказуал</li>
+          <li>Боты для Telegram / Discord</li>
+          <li>Godot, Unity, JS</li>
+          <li>Исходники и инструкция по запуску</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Заказать</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="container">
+    <h2>Кейсы</h2>
+    <p class="sub">Что делал и с каким результатом</p>
+    <div class="case">
+      <h3>Починил телеграм-бота для магазина</h3>
+      <p>Бот падал при оформлении заказа из-за ошибки в обработке callback-запросов.</p>
+      <div class="result">Результат: стабильная работа, +40% завершённых заказов за неделю.</div>
+    </div>
+    <div class="case">
+      <h3>Протестировал веб-игру перед релизом</h3>
+      <p>Нашёл 23 бага, включая критические в сохранении прогресса.</p>
+      <div class="result">Результат: релиз без скандалов, ни одного отзыва о потере сохранений.</div>
+    </div>
+    <div class="case">
+      <h3>Сделал мини-игру на Godot</h3>
+      <p>Гиперказуальная игра «поймай объект» под заказчика из маркетинга.</p>
+      <div class="result">Результат: сдал за 5 дней, заказчик использует как промо-механику.</div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="container">
+    <h2>Как я работаю</h2>
+    <p class="sub">Прозрачно на каждом шаге</p>
+    <div class="steps">
+      <div class="step"><h3>Заявка</h3><p>Пишете в Telegram или через форму, описываете задачу</p></div>
+      <div class="step"><h3>Оценка</h3><p>Говорю сроки и цену, беру 30–50% предоплаты</p></div>
+      <div class="step"><h3>Работа</h3><p>Держу в курсе, показываю промежуточный результат</p></div>
+      <div class="step"><h3>Сдача</h3><p>Отдаю результат, объясняю, что и почему изменил</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2>Оставить заявку</h2>
+    <p class="sub">Отвечаю в течение пары часов. Опишите задачу — оценю бесплатно.</p>
+    <form action="https://formspree.io/f/mppranyw" method="POST">
+      <input type="text" name="name" placeholder="Ваше имя" required>
+      <input type="text" name="contact" placeholder="Telegram или email для связи" required>
+      <textarea name="task" placeholder="Опишите задачу: что не работает / что нужно сделать" required></textarea>
+      <button type="submit" class="btn btn-primary">Отправить заявку</button>
+    </form>
+    <div class="contact-btns">
+      <a href="https://t.me/Minazun3" class="btn btn-outline" target="_blank">Telegram @Minazun3</a>
+      <a href="mailto:stoliarovtimofei12.09@gmail.com" class="btn btn-outline">Email</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 CodeFix. Помощь с кодом, тестирование и разработка игр.</p>
+    <p style="margin-top:8px"><a href="/privacy.html">Политика конфиденциальности</a> · <a href="/offer.html">Публичная оферта</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
